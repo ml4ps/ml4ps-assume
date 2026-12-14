@@ -1,0 +1,8 @@
+# Companion Python dependencies for ml4ps-assume.
+# setup_lab_pc.sh installs CPU-only PyTorch and ASSUME (`pip install -e "./assume[all]"`) first.
+highspy
+pypsa
+psycopg2-binary
+sqlalchemy
+pandas
+numpy

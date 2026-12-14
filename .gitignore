@@ -1,0 +1,38 @@
+# Cloned upstream ASSUME repo (installed automatically by setup_lab_pc.sh)
+assume/
+
+# Generated ASSUME scenario folders (rebuilt locally via 01_build_ml4ps_sandbox.py)
+scenarios/
+ml4ps_scenarios/
+
+# Raw / proprietary grid & market data (NEVER commit to public repo)
+data/case330.m
+*.xlsx
+*.xls
+*.zip
+*.pdf
+*.mat
+*.raw
+
+# Python virtual environments & caches
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Backups, environment files, logs & temporary exports
+*.bak
+.env
+.env.*
+*.log
+tmp_*.csv
+*.png
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

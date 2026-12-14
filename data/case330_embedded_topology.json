@@ -1,0 +1,1415 @@
+{
+  "buses": [
+    {
+      "name": "ADIAGBO_3",
+      "v_nom": 330.0,
+      "x": 8.308,
+      "y": 5.052,
+      "disco": "PH",
+      "base_load_mw": 85.0
+    },
+    {
+      "name": "AFAM_IV_3",
+      "v_nom": 330.0,
+      "x": 7.253,
+      "y": 4.851,
+      "disco": "PH",
+      "base_load_mw": 145.0
+    },
+    {
+      "name": "AJAOKUTA_3",
+      "v_nom": 330.0,
+      "x": 6.655,
+      "y": 7.558,
+      "disco": "ABUJA",
+      "base_load_mw": 95.0
+    },
+    {
+      "name": "AJA_3",
+      "v_nom": 330.0,
+      "x": 3.57,
+      "y": 6.469,
+      "disco": "EKO",
+      "base_load_mw": 135.0
+    },
+    {
+      "name": "AKANGBA_3",
+      "v_nom": 330.0,
+      "x": 3.347,
+      "y": 6.497,
+      "disco": "EKO",
+      "base_load_mw": 150.0
+    },
+    {
+      "name": "ALADJA_3",
+      "v_nom": 330.0,
+      "x": 5.768,
+      "y": 5.505,
+      "disco": "BENIN",
+      "base_load_mw": 55.0
+    },
+    {
+      "name": "ALAGBON_3",
+      "v_nom": 330.0,
+      "x": 3.418,
+      "y": 6.453,
+      "disco": "EKO",
+      "base_load_mw": 125.0
+    },
+    {
+      "name": "ALAOJI_3",
+      "v_nom": 330.0,
+      "x": 7.33,
+      "y": 5.068,
+      "disco": "ENUGU",
+      "base_load_mw": 45.0
+    },
+    {
+      "name": "ASABA_3",
+      "v_nom": 330.0,
+      "x": 6.733,
+      "y": 6.198,
+      "disco": "BENIN",
+      "base_load_mw": 45.0
+    },
+    {
+      "name": "AYEDE_3",
+      "v_nom": 330.0,
+      "x": 3.854,
+      "y": 7.367,
+      "disco": "IBADAN",
+      "base_load_mw": 155.0
+    },
+    {
+      "name": "AZURA",
+      "v_nom": 330.0,
+      "x": 5.689,
+      "y": 6.417,
+      "disco": "HUB",
+      "base_load_mw": 0.0
+    },
+    {
+      "name": "BENIN_3",
+      "v_nom": 330.0,
+      "x": 5.622,
+      "y": 6.335,
+      "disco": "BENIN",
+      "base_load_mw": 110.0
+    },
+    {
+      "name": "BKEBBI_3",
+      "v_nom": 330.0,
+      "x": 4.199,
+      "y": 12.454,
+      "disco": "KADUNA",
+      "base_load_mw": 112.0
+    },
+    {
+      "name": "CALABAR_PS_3",
+      "v_nom": 330.0,
+      "x": 8.338,
+      "y": 5.148,
+      "disco": "PH",
+      "base_load_mw": 75.0
+    },
+    {
+      "name": "DAMATURU_3",
+      "v_nom": 330.0,
+      "x": 11.961,
+      "y": 11.747,
+      "disco": "YOLA",
+      "base_load_mw": 30.0
+    },
+    {
+      "name": "DELTA_IV_3",
+      "v_nom": 330.0,
+      "x": 5.986,
+      "y": 5.545,
+      "disco": "BENIN",
+      "base_load_mw": 65.0
+    },
+    {
+      "name": "EGBEMA_3",
+      "v_nom": 330.0,
+      "x": 6.762,
+      "y": 5.553,
+      "disco": "HUB",
+      "base_load_mw": 0.0
+    },
+    {
+      "name": "EGBIN_3",
+      "v_nom": 330.0,
+      "x": 3.615,
+      "y": 6.563,
+      "disco": "IKEJA",
+      "base_load_mw": 145.0
+    },
+    {
+      "name": "GANMO_3",
+      "v_nom": 330.0,
+      "x": 4.607,
+      "y": 8.423,
+      "disco": "IBADAN",
+      "base_load_mw": 95.0
+    },
+    {
+      "name": "GEREGU",
+      "v_nom": 330.0,
+      "x": 6.678,
+      "y": 7.536,
+      "disco": "HUB",
+      "base_load_mw": 0.0
+    },
+    {
+      "name": "GOMBE_3",
+      "v_nom": 330.0,
+      "x": 11.167,
+      "y": 10.289,
+      "disco": "JOS",
+      "base_load_mw": 55.0
+    },
+    {
+      "name": "GWAGW_BB1",
+      "v_nom": 330.0,
+      "x": 7.081,
+      "y": 8.943,
+      "disco": "HUB",
+      "base_load_mw": 0.0
+    },
+    {
+      "name": "IHOVBOR_3",
+      "v_nom": 330.0,
+      "x": 5.681,
+      "y": 6.409,
+      "disco": "BENIN",
+      "base_load_mw": 40.0
+    },
+    {
+      "name": "IKEJA_W_3",
+      "v_nom": 330.0,
+      "x": 3.249,
+      "y": 6.618,
+      "disco": "IKEJA",
+      "base_load_mw": 195.0
+    },
+    {
+      "name": "IKEJA_W_3B",
+      "v_nom": 330.0,
+      "x": 3.241,
+      "y": 6.625,
+      "disco": "IKEJA",
+      "base_load_mw": 145.0
+    },
+    {
+      "name": "IKOT_EKPENE",
+      "v_nom": 330.0,
+      "x": 7.715,
+      "y": 5.182,
+      "disco": "HUB",
+      "base_load_mw": 0.0
+    },
+    {
+      "name": "JEBBA_G_S_3",
+      "v_nom": 330.0,
+      "x": 4.788,
+      "y": 9.136,
+      "disco": "HUB",
+      "base_load_mw": 0.0
+    },
+    {
+      "name": "JEBBA_T_S_3",
+      "v_nom": 330.0,
+      "x": 4.823,
+      "y": 9.12,
+      "disco": "IBADAN",
+      "base_load_mw": 75.0
+    },
+    {
+      "name": "JOS_3",
+      "v_nom": 330.0,
+      "x": 8.884,
+      "y": 9.845,
+      "disco": "JOS",
+      "base_load_mw": 75.0
+    },
+    {
+      "name": "KADUNA_3",
+      "v_nom": 330.0,
+      "x": 7.392,
+      "y": 10.579,
+      "disco": "KADUNA",
+      "base_load_mw": 160.0
+    },
+    {
+      "name": "KAINJI_G_S_3",
+      "v_nom": 330.0,
+      "x": 4.613,
+      "y": 9.864,
+      "disco": "HUB",
+      "base_load_mw": 0.0
+    },
+    {
+      "name": "KANO_3",
+      "v_nom": 330.0,
+      "x": 8.504,
+      "y": 11.894,
+      "disco": "KANO",
+      "base_load_mw": 255.0
+    },
+    {
+      "name": "KATAMPE_3",
+      "v_nom": 330.0,
+      "x": 7.46,
+      "y": 9.106,
+      "disco": "ABUJA",
+      "base_load_mw": 230.0
+    },
+    {
+      "name": "LAFIA_3",
+      "v_nom": 330.0,
+      "x": 8.516,
+      "y": 8.493,
+      "disco": "ABUJA",
+      "base_load_mw": 86.0
+    },
+    {
+      "name": "LEKKI_330",
+      "v_nom": 330.0,
+      "x": 3.52,
+      "y": 6.442,
+      "disco": "EKO",
+      "base_load_mw": 130.0
+    },
+    {
+      "name": "LOKOJA_3",
+      "v_nom": 330.0,
+      "x": 6.735,
+      "y": 7.802,
+      "disco": "ABUJA",
+      "base_load_mw": 85.0
+    },
+    {
+      "name": "MAIDUGURI_3",
+      "v_nom": 330.0,
+      "x": 13.151,
+      "y": 11.831,
+      "disco": "YOLA",
+      "base_load_mw": 44.0
+    },
+    {
+      "name": "MAKURDI_3",
+      "v_nom": 330.0,
+      "x": 8.539,
+      "y": 7.652,
+      "disco": "JOS",
+      "base_load_mw": 50.0
+    },
+    {
+      "name": "M_CITY_330",
+      "v_nom": 330.0,
+      "x": 7.505,
+      "y": 10.515,
+      "disco": "HUB",
+      "base_load_mw": 0.0
+    },
+    {
+      "name": "NBUSA_FAKUN",
+      "v_nom": 330.0,
+      "x": 4.518,
+      "y": 9.886,
+      "disco": "IBADAN",
+      "base_load_mw": 48.0
+    },
+    {
+      "name": "NHAVEN_3",
+      "v_nom": 330.0,
+      "x": 7.525,
+      "y": 6.458,
+      "disco": "ENUGU",
+      "base_load_mw": 85.0
+    },
+    {
+      "name": "OKE_ARO_3",
+      "v_nom": 330.0,
+      "x": 3.31,
+      "y": 6.688,
+      "disco": "IKEJA",
+      "base_load_mw": 150.0
+    },
+    {
+      "name": "OKPAI_3",
+      "v_nom": 330.0,
+      "x": 6.578,
+      "y": 5.718,
+      "disco": "HUB",
+      "base_load_mw": 0.0
+    },
+    {
+      "name": "OLORUNSOGO3",
+      "v_nom": 330.0,
+      "x": 3.192,
+      "y": 6.885,
+      "disco": "HUB",
+      "base_load_mw": 0.0
+    },
+    {
+      "name": "OMOKU_3",
+      "v_nom": 330.0,
+      "x": 6.657,
+      "y": 5.344,
+      "disco": "HUB",
+      "base_load_mw": 0.0
+    },
+    {
+      "name": "OMOTOSHO3",
+      "v_nom": 330.0,
+      "x": 4.721,
+      "y": 6.737,
+      "disco": "BENIN",
+      "base_load_mw": 45.0
+    },
+    {
+      "name": "ONITSHA_3",
+      "v_nom": 330.0,
+      "x": 6.786,
+      "y": 6.149,
+      "disco": "ENUGU",
+      "base_load_mw": 85.0
+    },
+    {
+      "name": "OSOGBO_3",
+      "v_nom": 330.0,
+      "x": 4.542,
+      "y": 7.783,
+      "disco": "IBADAN",
+      "base_load_mw": 130.0
+    },
+    {
+      "name": "OWERRI_3",
+      "v_nom": 330.0,
+      "x": 7.054,
+      "y": 5.476,
+      "disco": "ENUGU",
+      "base_load_mw": 45.0
+    },
+    {
+      "name": "RIM_ZAKARA_3",
+      "v_nom": 330.0,
+      "x": 8.423,
+      "y": 11.981,
+      "disco": "HUB",
+      "base_load_mw": 0.0
+    },
+    {
+      "name": "SAKETE_3",
+      "v_nom": 330.0,
+      "x": 2.658,
+      "y": 6.736,
+      "disco": "WAPP_EXPORT",
+      "base_load_mw": 240.0
+    },
+    {
+      "name": "SAPELE_3",
+      "v_nom": 330.0,
+      "x": 5.643,
+      "y": 5.925,
+      "disco": "HUB",
+      "base_load_mw": 0.0
+    },
+    {
+      "name": "SHIRORO_3",
+      "v_nom": 330.0,
+      "x": 6.834,
+      "y": 9.974,
+      "disco": "ABUJA",
+      "base_load_mw": 85.0
+    },
+    {
+      "name": "TRIPLE_POINT",
+      "v_nom": 330.0,
+      "x": 6.2,
+      "y": 9.76,
+      "disco": "HUB",
+      "base_load_mw": 0.0
+    },
+    {
+      "name": "UGWUAJI_3",
+      "v_nom": 330.0,
+      "x": 7.53,
+      "y": 6.405,
+      "disco": "ENUGU",
+      "base_load_mw": 65.0
+    },
+    {
+      "name": "YOLA_3",
+      "v_nom": 330.0,
+      "x": 12.486,
+      "y": 9.203,
+      "disco": "YOLA",
+      "base_load_mw": 48.0
+    },
+    {
+      "name": "ZUNGERU_3",
+      "v_nom": 330.0,
+      "x": 6.155,
+      "y": 9.812,
+      "disco": "ABUJA",
+      "base_load_mw": 60.0
+    },
+    {
+      "name": "ZUNGERU_GS3",
+      "v_nom": 330.0,
+      "x": 6.29,
+      "y": 9.825,
+      "disco": "HUB",
+      "base_load_mw": 0.0
+    }
+  ],
+  "lines": [
+    {
+      "name": "L001_AJA_3_EGBIN_3",
+      "bus0": "AJA_3",
+      "bus1": "EGBIN_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 0.5445,
+      "x": 4.6391
+    },
+    {
+      "name": "L002_AJA_3_EGBIN_3",
+      "bus0": "AJA_3",
+      "bus1": "EGBIN_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 0.5445,
+      "x": 4.6391
+    },
+    {
+      "name": "L003_AJA_3_ALAGBON_3",
+      "bus0": "AJA_3",
+      "bus1": "ALAGBON_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 0.8178,
+      "x": 6.9446
+    },
+    {
+      "name": "L004_AJA_3_LEKKI_330",
+      "bus0": "AJA_3",
+      "bus1": "LEKKI_330",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 0.2722,
+      "x": 2.3196
+    },
+    {
+      "name": "L005_AKANGBA_3_IKEJA_W_3",
+      "bus0": "AKANGBA_3",
+      "bus1": "IKEJA_W_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 0.6752,
+      "x": 5.6214
+    },
+    {
+      "name": "L006_AKANGBA_3_IKEJA_W_3B",
+      "bus0": "AKANGBA_3",
+      "bus1": "IKEJA_W_3B",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 0.6752,
+      "x": 5.6214
+    },
+    {
+      "name": "L007_EGBIN_3_IKEJA_W_3",
+      "bus0": "EGBIN_3",
+      "bus1": "IKEJA_W_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 0.7078,
+      "x": 5.9568
+    },
+    {
+      "name": "L008_EGBIN_3_OKE_ARO_3",
+      "bus0": "EGBIN_3",
+      "bus1": "OKE_ARO_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 0.7078,
+      "x": 5.9568
+    },
+    {
+      "name": "L009_EGBIN_3_OKE_ARO_3",
+      "bus0": "EGBIN_3",
+      "bus1": "OKE_ARO_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 0.7078,
+      "x": 5.9568
+    },
+    {
+      "name": "L010_EGBIN_3_BENIN_3",
+      "bus0": "EGBIN_3",
+      "bus1": "BENIN_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 8.4909,
+      "x": 72.0874
+    },
+    {
+      "name": "L011_IKEJA_W_3_SAKETE_3",
+      "bus0": "IKEJA_W_3",
+      "bus1": "SAKETE_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 2.7334,
+      "x": 23.1739
+    },
+    {
+      "name": "L012_IKEJA_W_3_OLORUNSOGO3",
+      "bus0": "IKEJA_W_3",
+      "bus1": "OLORUNSOGO3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 1.6085,
+      "x": 13.6571
+    },
+    {
+      "name": "L013_IKEJA_W_3_OKE_ARO_3",
+      "bus0": "IKEJA_W_3",
+      "bus1": "OKE_ARO_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 0.7078,
+      "x": 5.9568
+    },
+    {
+      "name": "L014_OLORUNSOGO3_AYEDE_3",
+      "bus0": "OLORUNSOGO3",
+      "bus1": "AYEDE_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 2.3413,
+      "x": 19.8634
+    },
+    {
+      "name": "L015_OKE_ARO_3_IKEJA_W_3B",
+      "bus0": "OKE_ARO_3",
+      "bus1": "IKEJA_W_3B",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 0.7078,
+      "x": 5.9568
+    },
+    {
+      "name": "L016_ALAGBON_3_LEKKI_330",
+      "bus0": "ALAGBON_3",
+      "bus1": "LEKKI_330",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 0.5445,
+      "x": 4.2362
+    },
+    {
+      "name": "L017_IKEJA_W_3B_OSOGBO_3",
+      "bus0": "IKEJA_W_3B",
+      "bus1": "OSOGBO_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 9.7465,
+      "x": 82.7531
+    },
+    {
+      "name": "L018_IKEJA_W_3B_OMOTOSHO3",
+      "bus0": "IKEJA_W_3B",
+      "bus1": "OMOTOSHO3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 6.2323,
+      "x": 52.908
+    },
+    {
+      "name": "L019_AYEDE_3_OSOGBO_3",
+      "bus0": "AYEDE_3",
+      "bus1": "OSOGBO_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 4.4867,
+      "x": 38.0605
+    },
+    {
+      "name": "L020_OSOGBO_3_GANMO_3",
+      "bus0": "OSOGBO_3",
+      "bus1": "GANMO_3",
+      "v_nom": 330.0,
+      "s_nom": 628.7,
+      "r": 4.2286,
+      "x": 29.3202
+    },
+    {
+      "name": "L021_OSOGBO_3_JEBBA_T_S_3",
+      "bus0": "OSOGBO_3",
+      "bus1": "JEBBA_T_S_3",
+      "v_nom": 330.0,
+      "s_nom": 628.7,
+      "r": 8.7349,
+      "x": 60.5702
+    },
+    {
+      "name": "L022_OSOGBO_3_JEBBA_T_S_3",
+      "bus0": "OSOGBO_3",
+      "bus1": "JEBBA_T_S_3",
+      "v_nom": 330.0,
+      "s_nom": 628.7,
+      "r": 8.7349,
+      "x": 60.5702
+    },
+    {
+      "name": "L023_OSOGBO_3_IHOVBOR_3",
+      "bus0": "OSOGBO_3",
+      "bus1": "IHOVBOR_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 7.8996,
+      "x": 67.0606
+    },
+    {
+      "name": "L024_GANMO_3_JEBBA_T_S_3",
+      "bus0": "GANMO_3",
+      "bus1": "JEBBA_T_S_3",
+      "v_nom": 330.0,
+      "s_nom": 628.7,
+      "r": 6.1202,
+      "x": 42.4372
+    },
+    {
+      "name": "L025_BKEBBI_3_KAINJI_G_S_3",
+      "bus0": "BKEBBI_3",
+      "bus1": "KAINJI_G_S_3",
+      "v_nom": 330.0,
+      "s_nom": 628.7,
+      "r": 17.2476,
+      "x": 119.5962
+    },
+    {
+      "name": "L026_JEBBA_T_S_3_JEBBA_G_S_3",
+      "bus0": "JEBBA_T_S_3",
+      "bus1": "JEBBA_G_S_3",
+      "v_nom": 330.0,
+      "s_nom": 628.7,
+      "r": 0.4454,
+      "x": 3.0862
+    },
+    {
+      "name": "L027_JEBBA_T_S_3_JEBBA_G_S_3",
+      "bus0": "JEBBA_T_S_3",
+      "bus1": "JEBBA_G_S_3",
+      "v_nom": 330.0,
+      "s_nom": 628.7,
+      "r": 0.4454,
+      "x": 3.0862
+    },
+    {
+      "name": "L028_JEBBA_T_S_3_KAINJI_G_S_3",
+      "bus0": "JEBBA_T_S_3",
+      "bus1": "KAINJI_G_S_3",
+      "v_nom": 330.0,
+      "s_nom": 628.7,
+      "r": 4.5063,
+      "x": 31.2489
+    },
+    {
+      "name": "L029_JEBBA_T_S_3_KAINJI_G_S_3",
+      "bus0": "JEBBA_T_S_3",
+      "bus1": "KAINJI_G_S_3",
+      "v_nom": 330.0,
+      "s_nom": 628.7,
+      "r": 4.5063,
+      "x": 31.2489
+    },
+    {
+      "name": "L030_JEBBA_T_S_3_TRIPLE_POINT",
+      "bus0": "JEBBA_T_S_3",
+      "bus1": "TRIPLE_POINT",
+      "v_nom": 330.0,
+      "s_nom": 628.7,
+      "r": 10.8061,
+      "x": 74.9308
+    },
+    {
+      "name": "L031_JEBBA_T_S_3_TRIPLE_POINT",
+      "bus0": "JEBBA_T_S_3",
+      "bus1": "TRIPLE_POINT",
+      "v_nom": 330.0,
+      "s_nom": 628.7,
+      "r": 10.8061,
+      "x": 74.9308
+    },
+    {
+      "name": "L032_KAINJI_G_S_3_NBUSA_FAKUN",
+      "bus0": "KAINJI_G_S_3",
+      "bus1": "NBUSA_FAKUN",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 0.1089,
+      "x": 0.5489
+    },
+    {
+      "name": "L033_KAINJI_G_S_3_NBUSA_FAKUN",
+      "bus0": "KAINJI_G_S_3",
+      "bus1": "NBUSA_FAKUN",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 0.1089,
+      "x": 0.5489
+    },
+    {
+      "name": "L034_TRIPLE_POINT_ZUNGERU_3",
+      "bus0": "TRIPLE_POINT",
+      "bus1": "ZUNGERU_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 2.9599,
+      "x": 25.1309
+    },
+    {
+      "name": "L035_TRIPLE_POINT_ZUNGERU_3",
+      "bus0": "TRIPLE_POINT",
+      "bus1": "ZUNGERU_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 2.9599,
+      "x": 25.1309
+    },
+    {
+      "name": "L036_TRIPLE_POINT_SHIRORO_3",
+      "bus0": "TRIPLE_POINT",
+      "bus1": "SHIRORO_3",
+      "v_nom": 330.0,
+      "s_nom": 628.7,
+      "r": 2.7966,
+      "x": 19.3918
+    },
+    {
+      "name": "L037_TRIPLE_POINT_SHIRORO_3",
+      "bus0": "TRIPLE_POINT",
+      "bus1": "SHIRORO_3",
+      "v_nom": 330.0,
+      "s_nom": 628.7,
+      "r": 2.7966,
+      "x": 19.3918
+    },
+    {
+      "name": "L038_ZUNGERU_3_ZUNGERU_GS3",
+      "bus0": "ZUNGERU_3",
+      "bus1": "ZUNGERU_GS3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 0.1089,
+      "x": 0.5445
+    },
+    {
+      "name": "L039_ZUNGERU_3_ZUNGERU_GS3",
+      "bus0": "ZUNGERU_3",
+      "bus1": "ZUNGERU_GS3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 0.1089,
+      "x": 0.5445
+    },
+    {
+      "name": "L040_SHIRORO_3_KADUNA_3",
+      "bus0": "SHIRORO_3",
+      "bus1": "KADUNA_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 3.7462,
+      "x": 31.777
+    },
+    {
+      "name": "L041_SHIRORO_3_KADUNA_3",
+      "bus0": "SHIRORO_3",
+      "bus1": "KADUNA_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 3.7462,
+      "x": 31.777
+    },
+    {
+      "name": "L042_SHIRORO_3_KATAMPE_3",
+      "bus0": "SHIRORO_3",
+      "bus1": "KATAMPE_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 8.5922,
+      "x": 66.0587
+    },
+    {
+      "name": "L043_SHIRORO_3_GWAGW_BB1",
+      "bus0": "SHIRORO_3",
+      "bus1": "GWAGW_BB1",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 5.7499,
+      "x": 44.2352
+    },
+    {
+      "name": "L044_ALADJA_3_DELTA_IV_3",
+      "bus0": "ALADJA_3",
+      "bus1": "DELTA_IV_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 1.2524,
+      "x": 10.596
+    },
+    {
+      "name": "L045_ALADJA_3_SAPELE_3",
+      "bus0": "ALADJA_3",
+      "bus1": "SAPELE_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 2.4611,
+      "x": 20.8544
+    },
+    {
+      "name": "L046_BENIN_3_DELTA_IV_3",
+      "bus0": "BENIN_3",
+      "bus1": "DELTA_IV_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 3.7538,
+      "x": 31.8674
+    },
+    {
+      "name": "L047_BENIN_3_SAPELE_3",
+      "bus0": "BENIN_3",
+      "bus1": "SAPELE_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 1.9711,
+      "x": 15.148
+    },
+    {
+      "name": "L048_BENIN_3_SAPELE_3",
+      "bus0": "BENIN_3",
+      "bus1": "SAPELE_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 1.9711,
+      "x": 15.148
+    },
+    {
+      "name": "L049_BENIN_3_SAPELE_3",
+      "bus0": "BENIN_3",
+      "bus1": "SAPELE_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 1.9711,
+      "x": 15.148
+    },
+    {
+      "name": "L050_BENIN_3_OMOTOSHO3",
+      "bus0": "BENIN_3",
+      "bus1": "OMOTOSHO3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 5.4526,
+      "x": 46.2945
+    },
+    {
+      "name": "L051_BENIN_3_IHOVBOR_3",
+      "bus0": "BENIN_3",
+      "bus1": "IHOVBOR_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 0.9801,
+      "x": 8.3091
+    },
+    {
+      "name": "L052_BENIN_3_ONITSHA_3",
+      "bus0": "BENIN_3",
+      "bus1": "ONITSHA_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 5.347,
+      "x": 45.346
+    },
+    {
+      "name": "L053_BENIN_3_ONITSHA_3",
+      "bus0": "BENIN_3",
+      "bus1": "ONITSHA_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 5.347,
+      "x": 45.346
+    },
+    {
+      "name": "L054_BENIN_3_ASABA_3",
+      "bus0": "BENIN_3",
+      "bus1": "ASABA_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 4.1676,
+      "x": 35.3816
+    },
+    {
+      "name": "L055_BENIN_3_AJAOKUTA_3",
+      "bus0": "BENIN_3",
+      "bus1": "AJAOKUTA_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 7.6883,
+      "x": 59.0891
+    },
+    {
+      "name": "L056_BENIN_3_AJAOKUTA_3",
+      "bus0": "BENIN_3",
+      "bus1": "AJAOKUTA_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 7.6883,
+      "x": 59.0891
+    },
+    {
+      "name": "L057_AZURA_IHOVBOR_3",
+      "bus0": "AZURA",
+      "bus1": "IHOVBOR_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 0.7732,
+      "x": 5.9133
+    },
+    {
+      "name": "L058_KADUNA_3_M_CITY_330",
+      "bus0": "KADUNA_3",
+      "bus1": "M_CITY_330",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 19.4746,
+      "x": 16.5332
+    },
+    {
+      "name": "L059_KADUNA_3_JOS_3",
+      "bus0": "KADUNA_3",
+      "bus1": "JOS_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 7.6448,
+      "x": 64.8717
+    },
+    {
+      "name": "L060_KADUNA_3_JOS_3",
+      "bus0": "KADUNA_3",
+      "bus1": "JOS_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 7.6448,
+      "x": 64.8717
+    },
+    {
+      "name": "L061_KADUNA_3_KANO_3",
+      "bus0": "KADUNA_3",
+      "bus1": "KANO_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 8.9734,
+      "x": 76.132
+    },
+    {
+      "name": "L062_M_CITY_330_JOS_3",
+      "bus0": "M_CITY_330",
+      "bus1": "JOS_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 6.2323,
+      "x": 52.908
+    },
+    {
+      "name": "L063_GOMBE_3_JOS_3",
+      "bus0": "GOMBE_3",
+      "bus1": "JOS_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 10.2911,
+      "x": 87.3814
+    },
+    {
+      "name": "L064_GOMBE_3_YOLA_3",
+      "bus0": "GOMBE_3",
+      "bus1": "YOLA_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 9.3654,
+      "x": 79.4425
+    },
+    {
+      "name": "L065_GOMBE_3_DAMATURU_3",
+      "bus0": "GOMBE_3",
+      "bus1": "DAMATURU_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 7.024,
+      "x": 59.5792
+    },
+    {
+      "name": "L066_JOS_3_LAFIA_3",
+      "bus0": "JOS_3",
+      "bus1": "LAFIA_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 7.3268,
+      "x": 56.3307
+    },
+    {
+      "name": "L067_JOS_3_LAFIA_3",
+      "bus0": "JOS_3",
+      "bus1": "LAFIA_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 7.3268,
+      "x": 56.3307
+    },
+    {
+      "name": "L068_MAIDUGURI_3_DAMATURU_3",
+      "bus0": "MAIDUGURI_3",
+      "bus1": "DAMATURU_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 4.7328,
+      "x": 40.1765
+    },
+    {
+      "name": "L069_NHAVEN_3_ONITSHA_3",
+      "bus0": "NHAVEN_3",
+      "bus1": "ONITSHA_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 3.7462,
+      "x": 31.777
+    },
+    {
+      "name": "L070_NHAVEN_3_UGWUAJI_3",
+      "bus0": "NHAVEN_3",
+      "bus1": "UGWUAJI_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 0.2722,
+      "x": 2.1235
+    },
+    {
+      "name": "L071_NHAVEN_3_UGWUAJI_3",
+      "bus0": "NHAVEN_3",
+      "bus1": "UGWUAJI_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 0.2722,
+      "x": 2.1235
+    },
+    {
+      "name": "L072_ONITSHA_3_OKPAI_3",
+      "bus0": "ONITSHA_3",
+      "bus1": "OKPAI_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 2.2052,
+      "x": 18.7264
+    },
+    {
+      "name": "L073_ONITSHA_3_OKPAI_3",
+      "bus0": "ONITSHA_3",
+      "bus1": "OKPAI_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 2.2052,
+      "x": 18.7264
+    },
+    {
+      "name": "L074_ONITSHA_3_ASABA_3",
+      "bus0": "ONITSHA_3",
+      "bus1": "ASABA_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 0.7405,
+      "x": 6.2824
+    },
+    {
+      "name": "L075_ONITSHA_3_ALAOJI_3",
+      "bus0": "ONITSHA_3",
+      "bus1": "ALAOJI_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 5.3797,
+      "x": 45.6727
+    },
+    {
+      "name": "L076_MAKURDI_3_UGWUAJI_3",
+      "bus0": "MAKURDI_3",
+      "bus1": "UGWUAJI_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 6.1147,
+      "x": 51.9159
+    },
+    {
+      "name": "L077_MAKURDI_3_UGWUAJI_3",
+      "bus0": "MAKURDI_3",
+      "bus1": "UGWUAJI_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 6.1147,
+      "x": 51.9159
+    },
+    {
+      "name": "L078_MAKURDI_3_LAFIA_3",
+      "bus0": "MAKURDI_3",
+      "bus1": "LAFIA_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 3.9454,
+      "x": 30.3319
+    },
+    {
+      "name": "L079_MAKURDI_3_LAFIA_3",
+      "bus0": "MAKURDI_3",
+      "bus1": "LAFIA_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 3.9454,
+      "x": 30.3319
+    },
+    {
+      "name": "L080_UGWUAJI_3_IKOT_EKPENE",
+      "bus0": "UGWUAJI_3",
+      "bus1": "IKOT_EKPENE",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 6.3815,
+      "x": 49.0812
+    },
+    {
+      "name": "L081_UGWUAJI_3_IKOT_EKPENE",
+      "bus0": "UGWUAJI_3",
+      "bus1": "IKOT_EKPENE",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 6.3815,
+      "x": 49.0812
+    },
+    {
+      "name": "L082_UGWUAJI_3_IKOT_EKPENE",
+      "bus0": "UGWUAJI_3",
+      "bus1": "IKOT_EKPENE",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 6.3815,
+      "x": 49.0812
+    },
+    {
+      "name": "L083_UGWUAJI_3_IKOT_EKPENE",
+      "bus0": "UGWUAJI_3",
+      "bus1": "IKOT_EKPENE",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 6.3815,
+      "x": 49.0812
+    },
+    {
+      "name": "L084_AFAM_IV_3_ALAOJI_3",
+      "bus0": "AFAM_IV_3",
+      "bus1": "ALAOJI_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 0.9801,
+      "x": 7.5794
+    },
+    {
+      "name": "L085_AFAM_IV_3_ALAOJI_3",
+      "bus0": "AFAM_IV_3",
+      "bus1": "ALAOJI_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 0.9801,
+      "x": 7.5794
+    },
+    {
+      "name": "L086_ALAOJI_3_IKOT_EKPENE",
+      "bus0": "ALAOJI_3",
+      "bus1": "IKOT_EKPENE",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 2.1225,
+      "x": 18.0219
+    },
+    {
+      "name": "L087_ALAOJI_3_IKOT_EKPENE",
+      "bus0": "ALAOJI_3",
+      "bus1": "IKOT_EKPENE",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 2.1225,
+      "x": 18.0219
+    },
+    {
+      "name": "L088_ALAOJI_3_OWERRI_3",
+      "bus0": "ALAOJI_3",
+      "bus1": "OWERRI_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 2.3196,
+      "x": 19.8416
+    },
+    {
+      "name": "L089_ALAOJI_3_OWERRI_3",
+      "bus0": "ALAOJI_3",
+      "bus1": "OWERRI_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 2.3196,
+      "x": 19.8416
+    },
+    {
+      "name": "L090_ADIAGBO_3_CALABAR_PS_3",
+      "bus0": "ADIAGBO_3",
+      "bus1": "CALABAR_PS_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 0.6937,
+      "x": 5.886
+    },
+    {
+      "name": "L091_ADIAGBO_3_CALABAR_PS_3",
+      "bus0": "ADIAGBO_3",
+      "bus1": "CALABAR_PS_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 0.6937,
+      "x": 5.886
+    },
+    {
+      "name": "L092_IKOT_EKPENE_CALABAR_PS_3",
+      "bus0": "IKOT_EKPENE",
+      "bus1": "CALABAR_PS_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 2.667,
+      "x": 22.6447
+    },
+    {
+      "name": "L093_IKOT_EKPENE_CALABAR_PS_3",
+      "bus0": "IKOT_EKPENE",
+      "bus1": "CALABAR_PS_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 2.667,
+      "x": 22.6447
+    },
+    {
+      "name": "L094_OWERRI_3_EGBEMA_3",
+      "bus0": "OWERRI_3",
+      "bus1": "EGBEMA_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 2.6354,
+      "x": 20.299
+    },
+    {
+      "name": "L095_OWERRI_3_EGBEMA_3",
+      "bus0": "OWERRI_3",
+      "bus1": "EGBEMA_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 2.6354,
+      "x": 20.299
+    },
+    {
+      "name": "L096_EGBEMA_3_OMOKU_3",
+      "bus0": "EGBEMA_3",
+      "bus1": "OMOKU_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 2.6354,
+      "x": 20.299
+    },
+    {
+      "name": "L097_EGBEMA_3_OMOKU_3",
+      "bus0": "EGBEMA_3",
+      "bus1": "OMOKU_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 2.6354,
+      "x": 20.299
+    },
+    {
+      "name": "L098_AJAOKUTA_3_GEREGU",
+      "bus0": "AJAOKUTA_3",
+      "bus1": "GEREGU",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 0.1089,
+      "x": 0.5554
+    },
+    {
+      "name": "L099_AJAOKUTA_3_GEREGU",
+      "bus0": "AJAOKUTA_3",
+      "bus1": "GEREGU",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 0.1089,
+      "x": 0.5554
+    },
+    {
+      "name": "L100_AJAOKUTA_3_LOKOJA_3",
+      "bus0": "AJAOKUTA_3",
+      "bus1": "LOKOJA_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 1.8622,
+      "x": 14.3639
+    },
+    {
+      "name": "L101_AJAOKUTA_3_LOKOJA_3",
+      "bus0": "AJAOKUTA_3",
+      "bus1": "LOKOJA_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 1.8622,
+      "x": 14.3639
+    },
+    {
+      "name": "L102_KATAMPE_3_GWAGW_BB1",
+      "bus0": "KATAMPE_3",
+      "bus1": "GWAGW_BB1",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 2.3217,
+      "x": 19.7076
+    },
+    {
+      "name": "L103_GWAGW_BB1_LOKOJA_3",
+      "bus0": "GWAGW_BB1",
+      "bus1": "LOKOJA_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 5.628,
+      "x": 47.7821
+    },
+    {
+      "name": "L104_GWAGW_BB1_LOKOJA_3",
+      "bus0": "GWAGW_BB1",
+      "bus1": "LOKOJA_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 5.628,
+      "x": 47.7821
+    },
+    {
+      "name": "L105_KANO_3_RIM_ZAKARA_3",
+      "bus0": "KANO_3",
+      "bus1": "RIM_ZAKARA_3",
+      "v_nom": 330.0,
+      "s_nom": 777.3,
+      "r": 0.5445,
+      "x": 5.445
+    }
+  ]
+}
